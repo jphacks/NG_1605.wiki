@@ -2,6 +2,7 @@
 ```sql
 CREATE TABLE IF NOT EXISTS `users` (
     `id` int(20) NOT NULL AUTO_INCREMENT,
+    `tw_id` varchar(255) NOT NULL,
     `username` varchar(255) NOT NULL,
     `password` varchar(40) DEFAULT NULL,
     `created` datetime DEFAULT NULL,
