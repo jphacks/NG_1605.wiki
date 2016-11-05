@@ -22,3 +22,8 @@ CREATE TABLE IF NOT EXISTS `favorites` (
     PRIMARY KEY (`id`)
 ) ENGINE=InnoDB  DEFAULT CHARSET=utf8 ;
 ```
+
+```sql
+insert into favorites (user_id, word1, word2) values (1, 'テポドン', '月面着弾');
+insert into favorites (user_id, word1, word2) values (1, 'テポドン', '脱北');
+``` 
