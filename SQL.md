@@ -32,7 +32,7 @@ insert into favorites (user_id, word1, word2) values (2, 'ガンダム', 'ブロ
 CREATE TABLE IF NOT EXISTS `search_keys` (
     id      int(20) NOT NULL AUTO_INCREMENT,
     user_id int(20) NOT NULL,
-    word   varchar(255) NOT, 
+    word   varchar(255) NOT NULL, 
     created datetime DEFAULT NULL,
     modified datetime DEFAULT NULL,
     PRIMARY KEY (`id`)
