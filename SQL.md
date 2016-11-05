@@ -26,4 +26,5 @@ CREATE TABLE IF NOT EXISTS `favorites` (
 ```sql
 insert into favorites (user_id, word1, word2) values (1, 'テポドン', '月面着弾');
 insert into favorites (user_id, word1, word2) values (1, 'テポドン', '脱北');
+insert into favorites (user_id, word1, word2) values (2, 'ガンダム', 'ブロッコリー');
 ``` 
