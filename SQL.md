@@ -11,3 +11,14 @@ CREATE TABLE IF NOT EXISTS `users` (
     PRIMARY KEY (`id`)
 ) ENGINE=InnoDB  DEFAULT CHARSET=utf8 ;
 ```
+```sql
+CREATE TABLE IF NOT EXISTS `favorites` (
+    id      int(20) NOT NULL AUTO_INCREMENT,
+    user_id int(20) NOT NULL,
+    word1   varchar(255) NOT NULL,
+    word2   varchar(255) NOT NULL,
+    created datetime DEFAULT NULL,
+    modified datetime DEFAULT NULL,
+    PRIMARY KEY (`id`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 ;
+```
