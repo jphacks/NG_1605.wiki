@@ -29,10 +29,11 @@ insert into favorites (user_id, word1, word2) values (1, 'テポドン', '脱北
 insert into favorites (user_id, word1, word2) values (2, 'ガンダム', 'ブロッコリー');
 ``` 
 ```sql
-CREATE TABLE IF NOT EXISTS `favorites` (
+CREATE TABLE IF NOT EXISTS `search_keys` (
     id      int(20) NOT NULL AUTO_INCREMENT,
     user_id int(20) NOT NULL,
-    word   varchar(255) NOT created datetime DEFAULT NULL,
+    word   varchar(255) NOT, 
+    created datetime DEFAULT NULL,
     modified datetime DEFAULT NULL,
     PRIMARY KEY (`id`)
 ) ENGINE=InnoDB  DEFAULT CHARSET=utf8 ;
